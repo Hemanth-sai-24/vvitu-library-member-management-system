@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-vvitu-orange: #D85222;
+  --color-vvitu-orange-hover: #BF4418;
+  --color-vvitu-coral: #F27A4B;
+  --color-vvitu-tint: #FFF4EF;
+  --color-vvitu-navy: #0F1E3D;
+  --color-vvitu-navy-light: #162A52;
+  --color-vvitu-navy-dark: #0A152C;
+  --color-vvitu-canvas: #F4F6F9;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #0F1E3D;
+    background-color: #F4F6F9;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #D85222;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

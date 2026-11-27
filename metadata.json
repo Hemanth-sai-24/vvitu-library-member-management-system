@@ -1,0 +1,6 @@
+{
+  "name": "VVITU Library Member Management System",
+  "description": "University Library Member Management System for Vasireddy Venkatadri International Technological University (VVITU) supporting Administrator, Librarian, and Member roles for member registration, memberships and renewals, fine tracking, and system activity monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
